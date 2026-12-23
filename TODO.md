@@ -42,16 +42,16 @@ it does). Design in the KB node, Enclosures for other projects.
 
 ## Considered
 
-- Considered, not ordered: textured PEI spring steel with magnetic base, ~฿900, which is the
+- [2 sm, rated 2026-12-23] Considered, not ordered: textured PEI spring steel with magnetic base, ~฿900, which is the
   right surface for PETG and would end the glass chipping.
-- Considered, not started: **24 V on the bed.** The version of the second-PSU mod with a
+- [1 lg, rated 2026-12-23] Considered, not started: **24 V on the bed.** The version of the second-PSU mod with a
   real payoff — heat-up in a few minutes rather than ~10, and 80 °C within reach. Two 12 V
   supplies in series into the bed only, external switch stays in the negative leg (the
   clone's PC817 input is isolated, so the stack can float). Not a drop-in: ~37 A full-on on
   this bed, so 10 AWG on the run, a 40 A-class switch (not the MOS25), `MAX_BED_POWER`
   back to ~128 or accept the inrush, and the negative-to-negative bond between the supplies
   has to go. Decide after a few prints whether the heat-up actually bothers you.
-- Considered, not ordered: bed insulation mat (cork or foil-faced) under the plate. Cheap,
+- [1 sm, rated 2026-12-23] Considered, not ordered: bed insulation mat (cork or foil-faced) under the plate. Cheap,
   no electrical risk, cuts heat-up time and holding duty. Check whether one is already
   fitted before buying.
 
