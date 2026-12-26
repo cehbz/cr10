@@ -32,14 +32,6 @@ so nothing is capping bed duty.
 On the next PETG part with a floor of about 200 mm or more, observe whether a corner lifts
 at bed 75 with the window closed and the fans off.
 
-## 5. RX100M6 tripod bracket
-
-Fit the print of `models/rx100m6-bracket.stl`. Dry, with the dummy battery in: the door
-resting on the slope's end without pinching the cable, the door's hinge arms clearing the
-boss, nothing touching the lens or LCD. When the 1/2" button-head screws and 1/4"-20 nuts
-arrive: the screw's protrusion, and whether the camera turns on the screw (a lip or a pad if
-it does). Design in the KB node, Enclosures for other projects.
-
 ## Considered
 
 - [2 sm, rated 2026-12-23] Considered, not ordered: textured PEI spring steel with magnetic base, ~฿900, which is the
@@ -54,6 +46,10 @@ it does). Design in the KB node, Enclosures for other projects.
 - [1 sm, rated 2026-12-23] Considered, not ordered: bed insulation mat (cork or foil-faced) under the plate. Cheap,
   no electrical risk, cuts heat-up time and holding duty. Check whether one is already
   fitted before buying.
+
+- [1 sm, rated 2026-12-26] Refine the RX100M6 tripod bracket (`models/rx100m6-bracket.f3d`), usable as printed:
+  move the camera screw's hole to the other side, and add a lip or a pad if the camera turns on the screw.
+  Design in the KB node, Enclosures for other projects.
 
 ## Standing
 
